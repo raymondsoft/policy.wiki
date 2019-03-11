@@ -1,4 +1,4 @@
-Welcome to the policy wiki!
+Welcome to the ellou wiki!
 
 
-this page contains links to my apps policies
+this wiki contains links to my apps policies and how to contact me
